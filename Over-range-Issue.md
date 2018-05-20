@@ -54,7 +54,7 @@ You may think there is some perfect solution to avoid this issue, sadly
 
 But we do have some workarounds to solve it to some extent, as you can guess, **none of them are perfect**
 
-The workarounds are listed as member of the ```OverRangePolicy``` enum, which you can specify in the ```GeneratorMethod``` annotation to indicate which one you want.
+The workarounds are listed as member of the [OverRangePolicy](https://github.com/GuuJiang/Jacob/blob/master/jacob-core/src/main/java/com/guujiang/jacob/annotation/OverRangePolicy.java) enum, which you can specify in the ```GeneratorMethod``` annotation to indicate which one you want.
 
 ## ReturnNull
 
