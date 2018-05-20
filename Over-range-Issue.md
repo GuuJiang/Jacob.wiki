@@ -95,4 +95,5 @@ for (int i : someCoRoutineMethod()) {
 The black magic behind this is to move the co-routine to the ```hasNext()``` method instead of the ```next()``` method, that means it breaks the law we mentioned in the first paragraph.
 - the ```hasNext()``` method is no longer idempotent, each time ```hasNext()``` is called will cause the co-routine move one step forward.
 - the ```next()``` method now has no side effect, it always return the value cached in last ```hasNext()``` method.
+
 So if clients directly call ```hasNext()``` and ```next()``` separately and not in the ```while``` loop form, the behavior is not like expected.  
